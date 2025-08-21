@@ -1,0 +1,33 @@
+max_column_width: 85
+action_types:
+  commands:
+    - command
+    - shell
+  files:
+    - lineinfile
+    - block
+    - blockinfile
+    - file
+    - copy
+    - stat
+    - ini_file
+    - replace
+    - stat
+  sysctl:
+    - sysctl
+  systemd:
+    - systemd
+    - service
+  others:
+    - assert
+    - cron
+    - find
+    - gather_fact
+    - getent
+    - mount
+    - package
+    - package_facts
+    - rpm_key
+    - service_fact
+    - slurp
+    - user
